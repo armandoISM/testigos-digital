@@ -13,7 +13,7 @@ const BASE = {
 
   // ID del archivo testigos-data.json. Lo muestra la pantalla "Configuración"
   // después de crear las carpetas del sistema.
-  DATA_FILE_ID: '',
+  DATA_FILE_ID: '1iXU0gTrh1SCxrA4PKQhJ_aLY2jjS9kIS',
 
   // Única cuenta que puede dar de alta campañas, aprobar fotos y registrar shots.
   ADMIN_EMAIL: 'armandobollasism@gmail.com',
