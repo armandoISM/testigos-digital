@@ -5,11 +5,11 @@
 
 const BASE = {
   // ID de cliente OAuth (Google Cloud → Credenciales → ID de cliente de OAuth 2.0)
-  CLIENT_ID: '',
+  CLIENT_ID: '1089975256178-5s14pbnmvbi08pu6e6j8uu79cf7o2ntk.apps.googleusercontent.com',
 
   // Clave de API (Google Cloud → Credenciales → Clave de API). Solo sirve para
   // que cualquiera con el link vea el panel sin iniciar sesión.
-  API_KEY: '',
+  API_KEY: 'AIzaSyBEoIQNOP1Aqp7pxOQL2wvfenxvs-9FRZo',
 
   // ID del archivo testigos-data.json. Lo muestra la pantalla "Configuración"
   // después de crear las carpetas del sistema.
